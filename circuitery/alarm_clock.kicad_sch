@@ -2250,6 +2250,17 @@
 	)
 	(bus
 		(pts
+			(xy 102.87 110.49) (xy 104.14 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 55 255 1)
+		)
+		(uuid "cde43706-c94d-4e5e-a824-7a4585dd4e3f")
+	)
+	(bus
+		(pts
 			(xy 91.44 149.86) (xy 91.44 128.27)
 		)
 		(stroke
@@ -2258,17 +2269,6 @@
 			(color 195 55 255 1)
 		)
 		(uuid "ce62fa65-8292-4cc8-b46e-4679a30adfca")
-	)
-	(bus
-		(pts
-			(xy 102.87 110.49) (xy 104.14 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 195 55 255 1)
-		)
-		(uuid "cf3ee085-d08d-4ad2-ac07-7a0e62064eb3")
 	)
 	(bus
 		(pts
@@ -2803,7 +2803,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 165.1 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -2883,7 +2883,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 165.1 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -2963,7 +2963,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 165.1 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -3122,7 +3122,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LCDTFT:LCD TFT 3.5_ ILI9486 PCB breakout male pins"
 			(at 62.23 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3256,7 +3256,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 165.1 140.97 0)
 			(hide yes)
 			(show_name no)
